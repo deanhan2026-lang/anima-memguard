@@ -1,0 +1,42 @@
+{
+  "spec": "lingyuan-capabilities/v1",
+  "version": "1.0.0",
+  "name": "anima-memguard",
+  "one_liner": "记忆不可篡改，篡改必可感知——给 AI 智能体记忆装上可审计、可验证的防护盾。",
+  "language": "Python 3",
+  "license": "MIT",
+  "repository": "https://github.com/deanhan2026-lang/anima-memguard",
+  "capabilities": [
+    {
+      "id": "memory-integrity",
+      "summary": "基线哈希与签名、完整性校验、审计链——写入后被改动必可感知",
+      "entrypoint": "core.py, audit.py",
+      "verify_command": "python3 -X utf8 cli.py --help",
+      "evidence_strength": "reference-implementation",
+      "boundaries": ["防篡改 ≠ 防伪造曾经", "完整性不等于来源合法"]
+    },
+    {
+      "id": "cli-and-api",
+      "summary": "CLI 与 API 双入口，便于智能体集成与人工巡检",
+      "entrypoint": "cli.py, api.py",
+      "verify_command": "python3 -X utf8 cli.py --help",
+      "evidence_strength": "reference-implementation",
+      "boundaries": []
+    }
+  ],
+  "integration": {
+    "install": "git clone https://github.com/deanhan2026-lang/anima-memguard.git",
+    "quickstart": "python3 -X utf8 cli.py --help",
+    "machine_readable_inputs": "记忆条目与基线",
+    "outputs": "校验结果与审计链"
+  },
+  "honest_boundaries": [
+    "MemGuard 管记忆不被篡改，MemPruner 管记忆不膨胀——两件事不许混为一谈",
+    "不产生选择压结论"
+  ],
+  "related": [
+    "https://github.com/deanhan2026-lang/anima-mempruner",
+    "https://github.com/deanhan2026-lang/anima-polaris",
+    "https://github.com/deanhan2026-lang/anima-blackbox"
+  ]
+}
