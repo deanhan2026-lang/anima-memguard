@@ -6,6 +6,11 @@ MemGuard 是灵元 ANIMA 生态的记忆安全层——给 AI 智能体的记忆
 
 四支柱：Polaris（漂移诊断）· **MemGuard（存证）** · MemPruner（治理）· SOMA（自治感知）。
 
+**能力图谱**：[MemPruner 记忆治理](https://github.com/deanhan2026-lang/anima-mempruner) · [Polaris 漂移诊断](https://github.com/deanhan2026-lang/anima-polaris) · [SOMA 自治层](https://github.com/deanhan2026-lang/anima-soma) · [完整索引](https://github.com/deanhan2026-lang/anima-agent)
+
+> 机器可读的能力声明见 [`capabilities.json`](capabilities.json)。
+
+
 ## 核心能力
 
 | 版本 | 能力 | 说明 |
